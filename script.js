@@ -2,6 +2,10 @@ const currencyType = document.getElementById("currency");
 const currency1 = document.getElementById("number1");
 const convert = document.getElementById("convert");
 const output = document.getElementById("output");
+convert.addEventListener("click", convertCurrency);
+console.log(currencyType.value)
+
+function convertCurrency(currency1){
 const baseRates = {
   EUR: { EUR: 1.00, GBP: 0.86, USD: 1.09, CHF: 1.06, SEK: 11.45 },
   GBP: { EUR: 1.16, GBP: 1.00, USD: 1.27, CHF: 1.23, SEK: 13.30 },
@@ -9,11 +13,9 @@ const baseRates = {
   CHF: { EUR: 0.94, GBP: 0.81, USD: 1.03, CHF: 1.00, SEK:10.80 },
   SEK: { EUR: 0.087, GBP: 0.075, USD: 0.095, CHF: 0.093, SEK: 1.00 }
 };
-convert.addEventListener("click", convertCurrency);
-console.log(currencyType.value)
-function convertCurrency(baseRates){
 
-if(currencyType.value == currencyType.GBP){
-    output.innerHTML = currency1 * baseRates.EUR.GBP.value
+if(currencyType.value = ){
+    output.innerHTML = currency1 * baseRates.EUR.GBP
+    console.log(currency1 * baseRates.EUR.GBP)
 }
 }
